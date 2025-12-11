@@ -1,0 +1,107 @@
+export const properties = [
+  {
+    id: 1,
+    type: 'apartment',
+    title: 'Modern Downtown Apartment',
+    location: '123 Main St, City Center',
+    bedrooms: 2,
+    bathrooms: 1,
+    area: 850,
+    price: 1200,
+    image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop',
+    description: 'Beautiful modern apartment in the heart of downtown. Features spacious living areas, updated kitchen, and stunning city views. Perfect for professionals seeking a convenient urban lifestyle.',
+    amenities: ['Parking', 'Elevator', 'Gym Access', 'Concierge', 'Pet Friendly']
+  },
+  {
+    id: 2,
+    type: 'house',
+    title: 'Cozy Family House',
+    location: '456 Oak Avenue, Suburbs',
+    bedrooms: 3,
+    bathrooms: 2,
+    area: 1200,
+    price: 1800,
+    image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&h=600&fit=crop',
+    description: 'Charming family home in a quiet suburban neighborhood. Features a large backyard, updated appliances, and plenty of space for growing families. Close to schools and parks.',
+    amenities: ['Garage', 'Backyard', 'Fireplace', 'Storage', 'Laundry Room']
+  },
+  {
+    id: 3,
+    type: 'condo',
+    title: 'Luxury Condo with View',
+    location: '789 Skyline Blvd, Downtown',
+    bedrooms: 2,
+    bathrooms: 2,
+    area: 1100,
+    price: 2200,
+    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=600&fit=crop',
+    description: 'Stunning luxury condo with panoramic city views. High-end finishes throughout, gourmet kitchen, and premium amenities. Ideal for those seeking an upscale urban living experience.',
+    amenities: ['Rooftop Terrace', 'Pool', 'Gym', 'Concierge', 'Valet Parking']
+  },
+  {
+    id: 4,
+    type: 'apartment',
+    title: 'Studio Apartment',
+    location: '321 Elm Street, Midtown',
+    bedrooms: 1,
+    bathrooms: 1,
+    area: 500,
+    price: 800,
+    image: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&h=600&fit=crop',
+    description: 'Efficient and well-designed studio apartment perfect for singles or couples. Modern amenities, great location, and affordable pricing. Ideal starter home in a vibrant neighborhood.',
+    amenities: ['Utilities Included', 'High-Speed Internet', 'Laundry Facilities', 'Storage']
+  },
+  {
+    id: 5,
+    type: 'house',
+    title: 'Spacious Family Home',
+    location: '654 Pine Road, Residential',
+    bedrooms: 4,
+    bathrooms: 3,
+    area: 1800,
+    price: 2500,
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop',
+    description: 'Large family home with multiple bedrooms and bathrooms. Perfect for large families. Features include a two-car garage, finished basement, and beautiful landscaping.',
+    amenities: ['2-Car Garage', 'Finished Basement', 'Large Yard', 'Fireplace', 'Home Office']
+  },
+  {
+    id: 6,
+    type: 'condo',
+    title: 'Modern Condo Unit',
+    location: '987 River Drive, Waterfront',
+    bedrooms: 2,
+    bathrooms: 1,
+    area: 950,
+    price: 1500,
+    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&h=600&fit=crop',
+    description: 'Contemporary condo with modern design and waterfront views. Open floor plan, updated kitchen, and access to community amenities. Great value in a desirable location.',
+    amenities: ['Waterfront View', 'Balcony', 'Community Pool', 'Fitness Center', 'Parking']
+  },
+  {
+    id: 7,
+    type: 'apartment',
+    title: 'Bright 2BR Apartment',
+    location: '147 Garden Lane, Park District',
+    bedrooms: 2,
+    bathrooms: 1,
+    area: 900,
+    price: 1100,
+    image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop',
+    description: 'Bright and airy two-bedroom apartment with lots of natural light. Located in a quiet park district with easy access to nature trails and recreational facilities.',
+    amenities: ['Natural Light', 'Park View', 'Balcony', 'Laundry', 'Parking']
+  },
+  {
+    id: 8,
+    type: 'house',
+    title: 'Charming Cottage',
+    location: '258 Country Lane, Quiet Area',
+    bedrooms: 2,
+    bathrooms: 1,
+    area: 1000,
+    price: 1400,
+    image: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&h=600&fit=crop',
+    description: 'Quaint cottage in a peaceful country setting. Charming character with modern updates. Perfect for those seeking a quiet retreat while still being close to city amenities.',
+    amenities: ['Garden', 'Patio', 'Storage Shed', 'Off-Street Parking', 'Quiet Neighborhood']
+  }
+];
+
